@@ -159,7 +159,7 @@ No cable? Worn USB port? **DubTransfer** sends songs from your computer to your 
 - **Free, no ads, no account.** Android 6.0 or newer.
 - For your own music collection: only send music you own or have permission to copy.
 
-<p align="center"><a href="https://www.dubmasta.com/dubtransfer/"><strong>⬇ Download DubTransfer</strong></a> · <a href="https://github.com/Dubmasta/DubPlayer/releases/tag/dubtransfer-v1.4">GitHub release</a></p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.dubmasta.dubtransfer&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme"><strong>▶ Get DubTransfer on Google Play</strong></a> · <a href="https://www.dubmasta.com/dubtransfer/">⬇ Download it from dubmasta.com</a></p>
 
 ---
 
@@ -189,6 +189,16 @@ The **DubPlayer paid version**, coming later, adds:
 - and more.
 
 In Free, these show a small lock.
+
+### 🍬 Coming soon: DubPlayer+, the candy edition
+
+A glossy 3D **Red Candy** look, a **5-band equalizer** and **Sound Enhancements**. One price, no subscription. [Watch the candy drop ▶](https://www.youtube.com/shorts/aXPxrQOdbhI)
+
+<p align="center">
+<a href="https://www.youtube.com/shorts/aXPxrQOdbhI"><img src="https://dubmasta.com/dubplayer/candy/candy-drop.jpg" width="250" alt="Red dp candies dropping (video)"></a>
+<img src="https://dubmasta.com/dubplayer/candy/red-candy.jpg" width="250" alt="DubPlayer+ in Red Candy">
+<img src="https://dubmasta.com/dubplayer/candy/sound.jpg" width="250" alt="DubPlayer+ Sound: 5-band EQ and Sound Enhancements">
+</p>
 
 ---
 
