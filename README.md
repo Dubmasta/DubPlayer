@@ -64,7 +64,7 @@ Copied thousands of MP3s from an old computer? Play them, and clean up the colle
 - **Remove from the app** (the file stays; bring it back any time with Restore removed songs) or **delete from the phone**.
 - **Thumbs-down** the songs you never want to hear again.
 
-**Then take it home.** Copy the cleaned-up collection back to your computer: the duplicates and songs you deleted are gone. In Free, the song info you fix is kept in DubPlayer; the paid version saves it into the music files too, so your whole collection goes back organized and better than before.
+**Then take it home.** Copy the cleaned-up collection back to your computer: the duplicates and songs you deleted are gone. In Free, the song info you fix is kept in DubPlayer; DubPlayer+ saves it into the music files too, so your whole collection goes back organized and better than before.
 
 ### 🎲 Random that keeps your music fresh
 Tap **Shuffle** and DubPlayer works through your whole library before it repeats. Songs you heart or rate highly come round more often. Songs you vote down are left out.
@@ -75,7 +75,7 @@ Rate songs as you listen. A heart, 1 to 5 stars, or a thumbs-down if you never w
 ### 🔊 Sound shaped for big speakers
 - **Gain, Bass and Treble** controls, with a one-tap **Flat**.
 - **Subwoofer Bass:** a deep lift for the low notes a subwoofer, party speaker or car woofer plays.
-- **Dubmasta Sound** *(paid version)*: one tap and DubPlayer makes every song sound its best on big speakers, by itself. Quiet songs come up to sit with today's loud ones, the sound gets fuller and more even, and dull or low-quality files (like 128 kbps MP3s) get their sparkle back.
+- **Dubmasta Sound** *(DubPlayer+)*: one tap and DubPlayer makes every song sound its best on big speakers, by itself. Quiet songs come up to sit with today's loud ones, the sound gets fuller and more even, and dull or low-quality files (like 128 kbps MP3s) get their sparkle back.
 - A built-in **limiter**, so the sound never clips or distorts, even turned up.
 - **Save a sound for one song**, and it plays that way every time.
 
@@ -175,29 +175,19 @@ A usage report is sent only when you choose to send it. It holds no song, artist
 
 ---
 
-## Free and paid
+## 🍬 DubPlayer+ is available on Google Play
 
-**DubPlayer Free has everything you need to play your music.**
-
-The **DubPlayer paid version**, coming later, adds:
-- **Dubmasta Sound**, the one-tap "sound its best" button;
-- the **Echo** effect and **Tape Sound**;
-- a **Mix** slider for each sound enhancement;
-- a **5-band EQ** with presets;
-- the **random skin** and **album playlists**;
-- **saving song information into your music files**;
-- and more.
-
-In Free, these show a small lock.
-
-### 🍬 Coming soon: DubPlayer+, the candy edition
-
-A glossy 3D **Red Candy** look, a **5-band equalizer** and **Sound Enhancements**. One price, no subscription. [Watch the candy drop ▶](https://www.youtube.com/shorts/aXPxrQOdbhI)
+**DubPlayer Free has everything you need to play your music.** The features with a small lock are in **DubPlayer+**: every feature unlocked, one purchase, no ads, no account.
 
 <p align="center">
-<a href="https://www.youtube.com/shorts/aXPxrQOdbhI"><img src="https://dubmasta.com/dubplayer/candy/candy-drop.jpg" width="250" alt="Red dp candies dropping (video)"></a>
-<img src="https://dubmasta.com/dubplayer/candy/red-candy.jpg" width="250" alt="DubPlayer+ in Red Candy">
-<img src="https://dubmasta.com/dubplayer/candy/sound.jpg" width="250" alt="DubPlayer+ Sound: 5-band EQ and Sound Enhancements">
+<a href="https://play.google.com/store/apps/details?id=com.dubmasta.dubplayer.full&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Ddubplayer-plus"><img src="screenshots/google-play-badge.png" height="64" alt="Get DubPlayer+ on Google Play"></a>
+</p>
+
+<p align="center">
+<img src="screenshots/plus-1-red-candy.jpg" width="200" alt="DubPlayer+ Playing screen in Red Candy">
+<img src="screenshots/plus-2-grape-sound.jpg" width="200" alt="DubPlayer+ Sound screen in Grape Candy: EQ presets and Sound Enhancements">
+<img src="screenshots/plus-3-mint-library.jpg" width="200" alt="DubPlayer+ Library in Mint Candy">
+<img src="screenshots/plus-4-cassette-3d.jpg" width="200" alt="DubPlayer+ Playing screen in Cassette 3D">
 </p>
 
 ---
